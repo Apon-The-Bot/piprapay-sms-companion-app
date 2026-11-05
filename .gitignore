@@ -10,3 +10,5 @@ captures
 .cxx
 *.apk
 *.jks
+config.bat
+node_modules
